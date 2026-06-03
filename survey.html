@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+      <title>Community Input Survey</title>
+      <link rel="stylesheet" href="survey.css">
+</head>
+<body>
+<div class="container">
+    <h1>Community Input Survey 2024</h1>
+    <p>We value your opinion! Please complete this survey to help improve our local area.</p>
+    <form>
+        <h3>1. Personal Information</h3>
+        <div class="row">
+            <div>
+                <label>Full Name</label>
+                <input type="text" placeholder="Hanu">
+            </div>
+            <div>
+                <label>Email Address</label>
+                <input type="email" placeholder="hanu@gmail.com">
+            </div>
+        </div>
+        <h3>2. Community Engagement</h3>
+        <label>Neighborhood</label>
+        <input type="text" placeholder="Oakwood">
+        <h3>3. Satisfaction Rating</h3>
+        <label>How satisfied are you with community services?</label>
+        <span>6/10</span>
+        <input type="range" min="1" max="10" value="6">
+        <div class="rating-labels">
+            <span>Very Dissatisfied</span>
+            <span>Very Satisfied</span>
+        </div>
+
+        <h3>4. Feedback Frequency</h3>
+        <label>Which of these Feedback methods do you prefer?</label>
+        <input type="checkbox"> Surveys
+        <input type="checkbox"> Focus groups
+        <input type="checkbox"> Interviews
+        <input type="checkbox"> Online Forums
+        <input type="checkbox"> Other
+
+        <h3>5. Primary Role(Please Select One)</h3>
+        <label>Which best describes your role in the community?</label>
+        <input type="radio" name="role"> Resident
+        <input type="radio" name="role"> Business Owner
+        <input type="radio" name="role"> Student
+        <input type="radio" name="role"> City Official
+
+        <h3>6. Local Events</h3>
+        <h3>7. Notifications</h3>
+        <label>Would you like to receive updates?</label>
+        <div class="notification-container">
+            <span>Yes</span>
+            <label class="switch">
+                <input type="checkbox">
+                <span class="slider"></span>
+            </label>
+            <span>No</span>
+        </div>
+
+        <h3>8. Feedback Categories</h3>
+        <label>Which areas need the most improvement?</label>
+        <input type="checkbox"> Parks & Recreation
+        <input type="checkbox"> Public Transport
+        <input type="checkbox"> Street Lighting 
+        <input type="checkbox"> Community Events 
+        <input type="checkbox"> Sanitation
+        <input type="checkbox"> Safety
+
+        <h3>9. Additional Comments</h3>
+        <textarea rows="5" placeholder="Please share any other feedback..."></textarea>
+        <div class="btn-container">
+            <button type="submit" class="submit-btn">Submit Survey &rarr;
+            </button>
+            <button type="reset" class="cancel-btn">Cancel</button>
+
+    </form>
+</div>
+
+</body>
+</html>
